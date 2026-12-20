@@ -269,7 +269,7 @@ export default function App() {
 
                 <span className="role-mask">
                   <span className="role-track">
-                    <span>CS Master’s</span>
+                    <span>Machine Learning Engineer</span>
                     <span>Student</span>
                     <span>Developer</span>
                     <span>Ping Pong Player</span>

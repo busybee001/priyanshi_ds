@@ -1,13 +1,13 @@
 export const data = {
   name: "Priyanshi Shukla",
   photo: "images/priyanshi.jpg",
-  location: "Washington D.C.",
+  location: "McLean, VA",
   phone: "+1 (804) 386-9533",
   email: "pri.shukla007@gmail.com",
   github: "busybee001",
   linkedin: "priyanshidev",
 
-  headline: "Innovative and collaborative software developer with 2+ years of experience building scalable applications and solving complex business problems.",
+  headline: "Innovative and collaborative Machine Learning Engineer with 2+ years of experience building scalable applications and solving complex business problems.",
 
   skills: {
     languages: ["Python", "JavaScript", "TypeScript", "SQL", "Java", "C", "C++", "OOPs", "R", "CSS"],
@@ -18,7 +18,7 @@ export const data = {
   experience: [
     {
       company: "caseFit Technologies",
-      title: "Software Engineer",
+      title: "Software ML Engineer",
       dates: "Sep 2021 – Jun 2023",
       bullets: [
         "Owned end-to-end development of core caseFit services (mobile + backend), delivering production-ready features with high availability (99%+) and reducing user-visible latency by ~75% through optimized API design and data flow.",
