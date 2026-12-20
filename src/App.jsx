@@ -264,8 +264,18 @@ export default function App() {
                 Priyanshi
               </h1>
 
-              <div className="mt-2 text-2xl sm:text-3xl font-medium text-zinc-200">
-                ML Engineer
+              <div className="mt-2 flex items-center gap-3 text-2xl sm:text-3xl font-medium text-zinc-200">
+                <span className="text-zinc-300">A</span>
+
+                <span className="role-mask">
+                  <span className="role-track">
+                    <span>ML Engineer</span>
+                    <span>Student</span>
+                    <span>Developer</span>
+                    <span>Ping Pong Player</span>
+                    <span>ML Engineer</span>
+                  </span>
+                </span>
               </div>
             </div>
           </div>
